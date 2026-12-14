@@ -27,6 +27,19 @@ Before the code, I studied Financial Management — that's why I still think in 
 
 ---
 
+## 🧩 Copilot UX components
+
+SPFx components that bring rich, interactive experiences right inside Microsoft 365 Copilot.
+
+| Project | What it does |
+|---|---|
+| [**copilotux-modern-search**](https://github.com/renatoromao/copilotux-modern-search) | SharePoint search in the style of PnP Modern Search, right inside Microsoft Copilot |
+| [copilotux-orgchart](https://github.com/renatoromao/copilotux-orgchart) | An interactive organization chart inside Microsoft Copilot |
+| [copilotux-power-platform-map](https://github.com/renatoromao/copilotux-power-platform-map) | A navigable map of the Power Platform tenant inside Microsoft 365 Copilot |
+| [copilotux-site-health](https://github.com/renatoromao/copilotux-site-health) | A health check for SharePoint sites inside Microsoft 365 Copilot |
+
+---
+
 ## 🚀 Featured projects
 
 ### [pnp/powerplatform-prompts](https://github.com/pnp/powerplatform-prompts) &nbsp;⭐ 300+
